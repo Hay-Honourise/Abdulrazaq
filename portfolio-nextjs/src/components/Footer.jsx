@@ -5,7 +5,14 @@ export default function Footer() {
       <div className="footer-text">
         <p>
           Copyright &copy; {year} by{" "}
-          <a href="#home">Hay~Honourise</a> | All Rights Reserved.
+          <a
+            href="https://myportfolio-ten-eosin.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Hay~Honourise
+          </a>{" "}
+          | All Rights Reserved.
         </p>
       </div>
       <div className="footer-iconTop">
